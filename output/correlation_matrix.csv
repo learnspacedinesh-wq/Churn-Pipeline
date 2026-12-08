@@ -1,0 +1,6 @@
+,SeniorCitizen,tenure,MonthlyCharges,TotalCharges,Churn
+SeniorCitizen,1.0,0.0153,0.2194,0.1019,0.1516
+tenure,0.0153,1.0,0.2453,0.8249,-0.3515
+MonthlyCharges,0.2194,0.2453,1.0,0.6503,0.1945
+TotalCharges,0.1019,0.8249,0.6503,1.0,-0.1979
+Churn,0.1516,-0.3515,0.1945,-0.1979,1.0

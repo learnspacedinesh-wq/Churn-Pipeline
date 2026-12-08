@@ -1,0 +1,59 @@
+# Local:  docker compose up --build -d          (uses the prefect-server container)
+# Cloud:  put PREFECT_API_URL / PREFECT_API_KEY of your Prefect Cloud workspace in .env
+#         then: docker compose up --build -d pipeline-worker api dashboard
+
+x-prefect-env: &prefect-env
+  PREFECT_API_URL: ${PREFECT_API_URL:-http://prefect-server:4200/api}
+  PREFECT_API_KEY: ${PREFECT_API_KEY:-}
+  PIPELINE_OUTPUT_DIR: /app/output
+
+services:
+  prefect-server:
+    build: .
+    command: prefect server start --host 0.0.0.0
+    ports:
+      - "4200:4200"
+    volumes:
+      - prefect-data:/root/.prefect
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4200/api/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  pipeline-worker:
+    build: .
+    command: python run_pipeline.py
+    environment: *prefect-env
+    volumes:
+      - pipeline-output:/app/output
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+  api:
+    build: .
+    command: uvicorn main:app --host 0.0.0.0 --port 8000
+    environment:
+      <<: *prefect-env
+      PREFECT_UI_URL: ${PREFECT_UI_URL:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      - pipeline-output:/app/output
+    restart: unless-stopped
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard.py --server.address=0.0.0.0 --server.port=8501
+    environment:
+      APP_API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  prefect-data:
+  pipeline-output:

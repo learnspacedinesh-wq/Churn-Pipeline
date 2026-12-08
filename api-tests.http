@@ -1,0 +1,45 @@
+### VS Code REST Client file - same requests as the Postman collection
+@baseUrl = http://127.0.0.1:8000
+@prefect = http://127.0.0.1:4200/api
+
+### Health
+GET {{baseUrl}}/api/v1/health
+
+### Application details from Prefect built-in API (flow, deployment, schedule, runs)
+GET {{baseUrl}}/api/v1/prefect/details
+
+### Flows / deployments
+GET {{baseUrl}}/api/v1/prefect/flows
+
+###
+GET {{baseUrl}}/api/v1/prefect/deployments
+
+### Recent flow runs
+GET {{baseUrl}}/api/v1/prefect/flow-runs?limit=5
+
+### Logs of latest run
+GET {{baseUrl}}/api/v1/prefect/logs?limit=20
+
+### Pipeline results
+GET {{baseUrl}}/api/v1/results/preprocessing
+
+###
+GET {{baseUrl}}/api/v1/results/model
+
+### Trigger a run (expect 202)
+POST {{baseUrl}}/api/v1/pipeline/run
+
+### Negative: 404
+GET {{baseUrl}}/api/v1/results/abc
+
+### Negative: 422
+GET {{baseUrl}}/api/v1/prefect/flow-runs?limit=500
+
+### Prefect built-in API directly
+GET {{prefect}}/health
+
+###
+POST {{prefect}}/deployments/filter
+Content-Type: application/json
+
+{"deployments": {"name": {"any_": ["telecom-churn-every-2-minutes"]}}}

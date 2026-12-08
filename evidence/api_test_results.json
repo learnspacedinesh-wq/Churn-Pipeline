@@ -1,0 +1,393 @@
+{
+  "run_at": "2026-12-08T18:10:06",
+  "passed": 16,
+  "total": 16,
+  "results": [
+    {
+      "test": "Health check",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/health",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 2.9,
+      "response": {
+        "status": "ok",
+        "application": "Telecom Churn Analytics",
+        "prefect_api": "http://127.0.0.1:4200/api",
+        "prefect_mode": "Prefect server"
+      }
+    },
+    {
+      "test": "Prefect application details",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/details",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 8625.2,
+      "response": "{\n  \"prefect_version\": \"3.9.6\",\n  \"prefect_mode\": \"Prefect server\",\n  \"flow\": {\n    \"id\": \"317acbba-82e8-4eb9-a10a-556023482d94\",\n    \"name\": \"telecom-customer-churn-analysis\",\n    \"created\": \"2026-12-08T09:38:56.353009Z\"\n  },\n  \"deployment\": {\n    \"id\": \"7f0e445c-e430-40ed-adc8-e4d9e0ff9266\",\n    \"name\": \"telecom-churn-every-2-minutes\",\n    \"status\": \"READY\",\n    \"paused\": false,\n    \"schedule\": \"Every 120 seconds (2 minutes)\",\n    \"schedule_active\": true,\n    \"tags\": [\n      \"assignment-1\",\n      \"dataops\",\n      \"churn\"\n    ],\n    \"entrypoint\": \"pipeline.py:telecom_churn_pipeline\",\n    \"created\": \"2026-12-08T09:38:56.491431Z\"\n  },\n  \"latest_flow_run\": {\n    \"id\": \"01a2553f-cc55-7856-99ed-3c5da17d4164\",\n    \"name\": \"industrious-platypus\",\n    \"state\": \"Running\",\n    \"start_time\": \"2026-12-08T12:39:38.536303Z\",\n    \"end_time\": null,\n    \"duration_seconds\": 0.0,\n    \"expected_start_time\": \"2026-12-08T11:22:49.023867Z\",\n    \"auto_scheduled\": true\n  },\n  \"next_scheduled_run\": {\n    \"id\": \"207ce7e2-8482-4837-9445-833947254fe6\",\n    \"name\": \"manual-api-run\",\n    \"state\": \"Late\",\n    \"start_time\": null,\n    \"end_time\": null,\n    \"duration_seconds\": 0.0,\n    \"expected_start_time\": \"2026-12-08T12:39:26.909898Z\",\n    \"auto_scheduled\": false\n  },\n  \"run_statistics\": {\n    \"finished_runs\": 37,\n    \"completed\": 37,\n    \"failed\": 0,\n    \"success_rate_%\": 100.0\n  },\n  \"prefect_dashboard\": \"http://127.0.0.1:4200\",\n  \"built_in_endpoints_used\": [\n    \"GET  /admin/version\",\n    \"POST /flows/f\n... (truncated)"
+    },
+    {
+      "test": "List flows",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/flows",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 835.5,
+      "response": [
+        {
+          "id": "317acbba-82e8-4eb9-a10a-556023482d94",
+          "name": "telecom-customer-churn-analysis",
+          "created": "2026-12-08T09:38:56.353009Z",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "test": "List deployments",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/deployments",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 953.8,
+      "response": [
+        {
+          "id": "7f0e445c-e430-40ed-adc8-e4d9e0ff9266",
+          "name": "telecom-churn-every-2-minutes",
+          "schedule": "Every 120 seconds (2 minutes)",
+          "status": "READY",
+          "paused": false,
+          "tags": [
+            "assignment-1",
+            "dataops",
+            "churn"
+          ]
+        }
+      ]
+    },
+    {
+      "test": "Recent flow runs",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/flow-runs?limit=5",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 2456.4,
+      "response": [
+        {
+          "id": "ba6725b3-4c04-42fe-be78-0cdb32335ae9",
+          "name": "manual-api-run",
+          "state": "Submitting",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T12:39:02.652967Z",
+          "auto_scheduled": false
+        },
+        {
+          "id": "01a255a9-d440-7ecb-9df7-71a4b453a11a",
+          "name": "quartz-goldfish",
+          "state": "Pending",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T12:38:49.023867Z",
+          "auto_scheduled": true
+        },
+        {
+          "id": "01a25542-4fbe-7653-a1b6-89c457cb34c8",
+          "name": "big-axolotl",
+          "state": "Submitting",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T11:46:49.023867Z",
+          "auto_scheduled": true
+        },
+        {
+          "id": "01a2553f-cc56-7905-8c61-6c16f8fab327",
+          "name": "glaring-shrimp",
+          "state": "Pending",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T11:44:49.023867Z",
+          "auto_scheduled": true
+        },
+        {
+          "id": "01a2553f-cc55-7cfe-8f2d-886d85c34510",
+          "name": "stalwart-cassowary",
+          "state": "Submitting",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T11:42:49.023867Z",
+          "auto_scheduled": true
+        }
+      ]
+    },
+    {
+      "test": "Flow run + task runs",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/flow-runs/ba6725b3-4c04-42fe-be78-0cdb32335ae9",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 2429.9,
+      "response": {
+        "flow_run": {
+          "id": "ba6725b3-4c04-42fe-be78-0cdb32335ae9",
+          "name": "manual-api-run",
+          "state": "Submitting",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T12:39:02.652967Z",
+          "auto_scheduled": false
+        },
+        "task_runs": []
+      }
+    },
+    {
+      "test": "Flow run logs",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/logs?limit=10",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 4274.8,
+      "response": "[\n  {\n    \"timestamp\": \"2026-12-08T12:39:20.825748Z\",\n    \"level\": \"INFO\",\n    \"logger\": \"prefect.flow_runs\",\n    \"message\": \"Beginning flow run 'groovy-ermine' for flow 'telecom-customer-churn-analysis'\"\n  },\n  {\n    \"timestamp\": \"2026-12-08T12:39:20.850632Z\",\n    \"level\": \"INFO\",\n    \"logger\": \"prefect.flow_runs\",\n    \"message\": \"==== Churn pipeline started ====\"\n  },\n  {\n    \"timestamp\": \"2026-12-08T12:39:21.751946Z\",\n    \"level\": \"INFO\",\n    \"logger\": \"prefect.task_runs\",\n    \"message\": \"Ingested 7043 rows x 21 columns from telco_churn.csv\"\n  },\n  {\n    \"timestamp\": \"2026-12-08T12:39:21.759586Z\",\n    \"level\": \"INFO\",\n    \"logger\": \"prefect.task_runs\",\n    \"message\": \"Finished in state Completed()\"\n  },\n  {\n    \"timestamp\": \"2026-12-08T12:39:21.767415Z\",\n    \"level\": \"INFO\",\n    \"logger\": \"prefect.task_runs\",\n    \"message\": \"Data types:\\ncustomerID              str\\ngender                  str\\nSeniorCitizen         int64\\nPartner                 str\\nDependents              str\\ntenure                int64\\nPhoneService            str\\nMultipleLines           str\\nInternetService         str\\nOnlineSecurity          str\\nOnlineBackup            str\\nDeviceProtection        str\\nTechSupport             str\\nStreamingTV             str\\nStreamingMovies         str\\nContract                str\\nPaperlessBilling        str\\nPaymentMethod           str\\nMonthlyCharges      float64\\nTotalCharges            str\\nChurn                   str\"\n  },\n  {\n    \"timestamp\": \"2026-12-08T\n... (truncated)"
+    },
+    {
+      "test": "Pipeline results - model section",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/results/model",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 3.2,
+      "response": {
+        "model": {
+          "name": "RandomForestClassifier (200 trees, max_depth 10, balanced)",
+          "metrics": {
+            "accuracy": 0.753,
+            "precision": 0.5234,
+            "recall": 0.7527,
+            "f1": 0.6174,
+            "roc_auc": 0.841,
+            "train_rows": 5616,
+            "test_rows": 1405,
+            "confusion_matrix": [
+              [
+                778,
+                255
+              ],
+              [
+                92,
+                280
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "test": "Run history",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/history?limit=5",
+      "request_body": null,
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 3.6,
+      "response": [
+        {
+          "generated_at": "2026-12-08T12:40:00.665562+00:00",
+          "flow_run_id": "01a2553f-cc54-79eb-b120-e46a74896db6",
+          "flow_run_name": "antique-eagle",
+          "records": 7043,
+          "missing_before": 11,
+          "missing_after": 0,
+          "roc_auc": 0.841,
+          "duration_seconds": 31.22
+        },
+        {
+          "generated_at": "2026-12-08T12:39:51.165227+00:00",
+          "flow_run_id": "01a2553f-cc54-7b14-ad6c-7eb82b1c862f",
+          "flow_run_name": "groovy-ermine",
+          "records": 7043,
+          "missing_before": 11,
+          "missing_after": 0,
+          "roc_auc": 0.841,
+          "duration_seconds": 30.32
+        },
+        {
+          "generated_at": "2026-12-08T12:39:31.474818+00:00",
+          "flow_run_id": "06b17e17-9ea6-7697-8000-529b6e93d39c",
+          "flow_run_name": "classic-prawn",
+          "records": 7043,
+          "missing_before": 11,
+          "missing_after": 0,
+          "roc_auc": 0.841,
+          "duration_seconds": 27.23
+        },
+        {
+          "generated_at": "2026-12-08T12:37:00.123453+00:00",
+          "flow_run_id": "06b17e17-9ea6-737f-8000-c0e8a6946a61",
+          "flow_run_name": "prehistoric-manatee",
+          "records": 7043,
+          "missing_before": 11,
+          "missing_after": 0,
+          "roc_auc": 0.841,
+          "duration_seconds": 10.67
+        },
+        {
+          "generated_at": "2026-12-08T12:35:06.545794+00:00",
+          "flow_run_id": "06b17e17-9ea5-7ddc-8000-170407880bd3",
+          "flow_run_name": "enlightened-ferret",
+          "records": 7043,
+          "missing_before": 11,
+          "missing_after": 0,
+          "roc_auc": 0.841,
+          "duration_seconds": 14.94
+        }
+      ]
+    },
+    {
+      "test": "Trigger pipeline run",
+      "method": "POST",
+      "url": "http://127.0.0.1:8001/api/v1/pipeline/run",
+      "request_body": null,
+      "expected_status": 202,
+      "status_code": 202,
+      "passed": true,
+      "elapsed_ms": 3004.7,
+      "response": {
+        "message": "Flow run created in Prefect",
+        "flow_run": {
+          "id": "8ae23f0f-dccb-4fd5-8e25-5f0c65c6fa83",
+          "name": "manual-api-run",
+          "state": "Scheduled",
+          "start_time": null,
+          "end_time": null,
+          "duration_seconds": 0.0,
+          "expected_start_time": "2026-12-08T12:40:05.309646Z",
+          "auto_scheduled": false
+        }
+      }
+    },
+    {
+      "test": "Unknown result section",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/results/abc",
+      "request_body": null,
+      "expected_status": 404,
+      "status_code": 404,
+      "passed": true,
+      "elapsed_ms": 4.0,
+      "response": {
+        "detail": "Unknown section 'abc'. Valid: ['binning', 'charts', 'dataset', 'duration_seconds', 'eda', 'encoding', 'feature_importance', 'generated_at', 'model', 'prefect_flow_run_id', 'prefect_flow_run_name', 'preprocessing']"
+      }
+    },
+    {
+      "test": "Unknown flow run id",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/flow-runs/00000000-0000-0000-0000-000000000000",
+      "request_body": null,
+      "expected_status": 404,
+      "status_code": 404,
+      "passed": true,
+      "elapsed_ms": 989.2,
+      "response": {
+        "detail": "Prefect returned 404 for flow_runs/00000000-0000-0000-0000-000000000000"
+      }
+    },
+    {
+      "test": "Invalid query parameter",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/flow-runs?limit=0",
+      "request_body": null,
+      "expected_status": 422,
+      "status_code": 422,
+      "passed": true,
+      "elapsed_ms": 3.6,
+      "response": {
+        "detail": [
+          {
+            "type": "greater_than_equal",
+            "loc": [
+              "query",
+              "limit"
+            ],
+            "msg": "Input should be greater than or equal to 1",
+            "input": "0",
+            "ctx": {
+              "ge": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "test": "Invalid UUID",
+      "method": "GET",
+      "url": "http://127.0.0.1:8001/api/v1/prefect/flow-runs/not-a-uuid",
+      "request_body": null,
+      "expected_status": 422,
+      "status_code": 422,
+      "passed": true,
+      "elapsed_ms": 4.3,
+      "response": {
+        "detail": [
+          {
+            "type": "uuid_parsing",
+            "loc": [
+              "path",
+              "flow_run_id"
+            ],
+            "msg": "Input should be a valid UUID, invalid character: found `n` at 0",
+            "input": "not-a-uuid",
+            "ctx": {
+              "error": "invalid character: found `n` at 0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "test": "Prefect flow runs count (direct)",
+      "method": "POST",
+      "url": "http://127.0.0.1:4200/api/flow_runs/count",
+      "request_body": {},
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 12.7,
+      "response": 101
+    },
+    {
+      "test": "Prefect deployments filter (direct)",
+      "method": "POST",
+      "url": "http://127.0.0.1:4200/api/deployments/filter",
+      "request_body": {
+        "limit": 5
+      },
+      "expected_status": 200,
+      "status_code": 200,
+      "passed": true,
+      "elapsed_ms": 23.9,
+      "response": "[\n  {\n    \"id\": \"7f0e445c-e430-40ed-adc8-e4d9e0ff9266\",\n    \"created\": \"2026-12-08T09:38:56.491431Z\",\n    \"updated\": \"2026-12-08T12:39:03.927000Z\",\n    \"name\": \"telecom-churn-every-2-minutes\",\n    \"version\": \"8f80304704447496be1f4cd2c3529214\",\n    \"description\": \"Ingest -> profile -> clean/impute -> normalize -> bin -> encode -> correlation -> feature importance -> charts -> publish. Runs every 2 minutes.\",\n    \"flow_id\": \"317acbba-82e8-4eb9-a10a-556023482d94\",\n    \"paused\": false,\n    \"schedules\": [\n      {\n        \"id\": \"260ec05f-8105-4daf-ba4f-c9e258ec835e\",\n        \"created\": \"2026-12-08T12:39:03.964604Z\",\n        \"updated\": \"2026-12-08T12:39:03.964604Z\",\n        \"deployment_id\": \"7f0e445c-e430-40ed-adc8-e4d9e0ff9266\",\n        \"schedule\": {\n          \"interval\": 120.0,\n          \"anchor_date\": \"2026-12-08T12:39:03.909430Z\",\n          \"timezone\": \"UTC\"\n        },\n        \"active\": true,\n        \"max_scheduled_runs\": null,\n        \"parameters\": {},\n        \"slug\": null\n      }\n    ],\n    \"concurrency_limit\": null,\n    \"global_concurrency_limit\": null,\n    \"concurrency_options\": null,\n    \"job_variables\": {},\n    \"parameters\": {},\n    \"tags\": [\n      \"assignment-1\",\n      \"dataops\",\n      \"churn\"\n    ],\n    \"labels\": {\n      \"prefect.flow.id\": \"317acbba-82e8-4eb9-a10a-556023482d94\"\n    },\n    \"work_queue_name\": null,\n    \"work_queue_id\": null,\n    \"last_polled\": \"2026-12-08T12:39:44.184785Z\",\n    \"parameter_openapi_schema\": {\n      \"title\": \"Parameters\",\n      \"type\": \"objec\n... (truncated)"
+    }
+  ]
+}

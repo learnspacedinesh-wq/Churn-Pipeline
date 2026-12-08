@@ -1,0 +1,31 @@
+{
+  "group_id": "GROUP_XX",
+  "submission_date": "",
+  "video_link": "https://drive.google.com/...",
+  "members": [
+    {
+      "name": "Member 1",
+      "bits_id": "2025XXXXXXX",
+      "contribution": "Business understanding, dataset selection and ingestion task, data profiling (summary statistics, data types, missing values)",
+      "share": "25%"
+    },
+    {
+      "name": "Member 2",
+      "bits_id": "2025XXXXXXX",
+      "contribution": "Cleaning and imputation, normalization, binning and encoding tasks, unit tests",
+      "share": "25%"
+    },
+    {
+      "name": "Member 3",
+      "bits_id": "2025XXXXXXX",
+      "contribution": "EDA - correlation analysis, Cramer's V, feature importance, charts; Streamlit dashboard",
+      "share": "25%"
+    },
+    {
+      "name": "Member 4",
+      "bits_id": "2025XXXXXXX",
+      "contribution": "Prefect Cloud deployment and 2-minute schedule, FastAPI service on Prefect REST API, Postman testing, report and video",
+      "share": "25%"
+    }
+  ]
+}

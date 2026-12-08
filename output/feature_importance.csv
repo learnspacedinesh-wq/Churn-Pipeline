@@ -1,0 +1,49 @@
+feature,rf_importance,mutual_info
+tenure_zscore,0.1197,0.07369
+Contract_Month-to-month,0.11132,0.08774
+TotalCharges_zscore,0.08176,0.04171
+OnlineSecurity_No,0.06415,0.05615
+MonthlyCharges_zscore,0.06246,0.04618
+Contract_Two year,0.06006,0.05291
+InternetService_Fiber optic,0.0559,0.04929
+TechSupport_No,0.04776,0.0662
+tenure_group_0-12 m,0.03635,0.05447
+PaymentMethod_Electronic check,0.03119,0.04778
+tenure_group_49-72 m,0.02616,0.03864
+Contract_One year,0.01948,0.01503
+InternetService_DSL,0.01881,0.01746
+OnlineBackup_No,0.01646,0.03873
+TechSupport_No internet service,0.01336,0.03221
+PaperlessBilling,0.01281,0.02144
+StreamingMovies_No internet service,0.01238,0.03807
+TechSupport_Yes,0.01218,0.01413
+DeviceProtection_No,0.01076,0.02576
+StreamingTV_No internet service,0.01022,0.02727
+OnlineSecurity_Yes,0.00973,0.01109
+DeviceProtection_No internet service,0.0095,0.03588
+OnlineBackup_No internet service,0.00869,0.03762
+gender,0.00829,0.0
+Partner,0.00828,0.02154
+InternetService_No,0.00801,0.03037
+OnlineSecurity_No internet service,0.00764,0.02667
+tenure_group_25-48 m,0.00718,0.00568
+StreamingMovies_Yes,0.00697,0.0
+MultipleLines_No,0.00696,0.00567
+Dependents,0.00679,0.01708
+MultipleLines_Yes,0.0067,0.00954
+charge_band_Medium,0.00657,0.0
+PaymentMethod_Credit card (automatic),0.00646,0.00742
+OnlineBackup_Yes,0.00643,0.01467
+charge_band_Very high,0.00623,0.00929
+StreamingTV_No,0.00607,0.01429
+StreamingMovies_No,0.00589,0.00282
+PaymentMethod_Bank transfer (automatic),0.00574,0.00896
+PaymentMethod_Mailed check,0.00571,0.00779
+SeniorCitizen,0.0057,0.00946
+DeviceProtection_Yes,0.00549,0.00431
+StreamingTV_Yes,0.00524,0.0
+tenure_group_13-24 m,0.00406,0.0
+charge_band_High,0.00382,0.01927
+PhoneService,0.00334,0.0
+MultipleLines_No phone service,0.00297,0.00727
+charge_band_Low,0.00228,0.02491

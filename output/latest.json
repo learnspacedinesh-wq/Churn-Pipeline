@@ -1,0 +1,679 @@
+{
+  "generated_at": "2026-12-08T13:33:58.779365+00:00",
+  "prefect_flow_run_id": "06b17fdc-ebd1-7d70-8000-348da9309017",
+  "prefect_flow_run_name": "energetic-ara",
+  "dataset": {
+    "name": "Telco Customer Churn (IBM sample, also on Kaggle)",
+    "source": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
+    "mirror": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+    "rows": 7043,
+    "columns": 21,
+    "target": "Churn",
+    "churn_rate_%": 26.45
+  },
+  "preprocessing": {
+    "dtypes": {
+      "customerID": "str",
+      "gender": "str",
+      "SeniorCitizen": "int64",
+      "Partner": "str",
+      "Dependents": "str",
+      "tenure": "int64",
+      "PhoneService": "str",
+      "MultipleLines": "str",
+      "InternetService": "str",
+      "OnlineSecurity": "str",
+      "OnlineBackup": "str",
+      "DeviceProtection": "str",
+      "TechSupport": "str",
+      "StreamingTV": "str",
+      "StreamingMovies": "str",
+      "Contract": "str",
+      "PaperlessBilling": "str",
+      "PaymentMethod": "str",
+      "MonthlyCharges": "float64",
+      "TotalCharges": "str",
+      "Churn": "str"
+    },
+    "missing_values_before": {
+      "TotalCharges": 11
+    },
+    "duplicate_ids": 0,
+    "imputation": {
+      "TotalCharges": {
+        "missing": 11,
+        "strategy": "median",
+        "value": 1403.875
+      }
+    },
+    "missing_values_after": 0,
+    "rows_after_cleaning": 7021,
+    "numeric_summary": [
+      {
+        "column": "SeniorCitizen",
+        "count": 7043.0,
+        "mean": 0.162,
+        "std": 0.369,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0,
+        "skew": 1.834
+      },
+      {
+        "column": "tenure",
+        "count": 7043.0,
+        "mean": 32.371,
+        "std": 24.559,
+        "min": 0.0,
+        "25%": 9.0,
+        "50%": 29.0,
+        "75%": 55.0,
+        "max": 72.0,
+        "skew": 0.24
+      },
+      {
+        "column": "MonthlyCharges",
+        "count": 7043.0,
+        "mean": 64.762,
+        "std": 30.09,
+        "min": 18.25,
+        "25%": 35.5,
+        "50%": 70.35,
+        "75%": 89.85,
+        "max": 118.75,
+        "skew": -0.221
+      },
+      {
+        "column": "TotalCharges",
+        "count": 7032.0,
+        "mean": 2283.3,
+        "std": 2266.771,
+        "min": 18.8,
+        "25%": 401.45,
+        "50%": 1397.475,
+        "75%": 3794.738,
+        "max": 8684.8,
+        "skew": 0.962
+      }
+    ],
+    "categorical_summary": [
+      {
+        "column": "gender",
+        "count": "7043",
+        "unique": "2",
+        "top": "Male",
+        "freq": "3555"
+      },
+      {
+        "column": "Partner",
+        "count": "7043",
+        "unique": "2",
+        "top": "No",
+        "freq": "3641"
+      },
+      {
+        "column": "Dependents",
+        "count": "7043",
+        "unique": "2",
+        "top": "No",
+        "freq": "4933"
+      },
+      {
+        "column": "PhoneService",
+        "count": "7043",
+        "unique": "2",
+        "top": "Yes",
+        "freq": "6361"
+      },
+      {
+        "column": "MultipleLines",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "3390"
+      },
+      {
+        "column": "InternetService",
+        "count": "7043",
+        "unique": "3",
+        "top": "Fiber optic",
+        "freq": "3096"
+      },
+      {
+        "column": "OnlineSecurity",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "3498"
+      },
+      {
+        "column": "OnlineBackup",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "3088"
+      },
+      {
+        "column": "DeviceProtection",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "3095"
+      },
+      {
+        "column": "TechSupport",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "3473"
+      },
+      {
+        "column": "StreamingTV",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "2810"
+      },
+      {
+        "column": "StreamingMovies",
+        "count": "7043",
+        "unique": "3",
+        "top": "No",
+        "freq": "2785"
+      },
+      {
+        "column": "Contract",
+        "count": "7043",
+        "unique": "3",
+        "top": "Month-to-month",
+        "freq": "3875"
+      },
+      {
+        "column": "PaperlessBilling",
+        "count": "7043",
+        "unique": "2",
+        "top": "Yes",
+        "freq": "4171"
+      },
+      {
+        "column": "PaymentMethod",
+        "count": "7043",
+        "unique": "4",
+        "top": "Electronic check",
+        "freq": "2365"
+      },
+      {
+        "column": "TotalCharges",
+        "count": "7043",
+        "unique": "6531",
+        "top": "20.2",
+        "freq": "11"
+      },
+      {
+        "column": "Churn",
+        "count": "7043",
+        "unique": "2",
+        "top": "No",
+        "freq": "5174"
+      }
+    ],
+    "normalization": [
+      {
+        "column": "tenure",
+        "method": "original",
+        "min": 0.0,
+        "max": 72.0,
+        "mean": 32.469,
+        "std": 24.535
+      },
+      {
+        "column": "tenure",
+        "method": "min-max",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.451,
+        "std": 0.341
+      },
+      {
+        "column": "tenure",
+        "method": "z-score",
+        "min": -1.323,
+        "max": 1.611,
+        "mean": 0.0,
+        "std": 1.0
+      },
+      {
+        "column": "MonthlyCharges",
+        "method": "original",
+        "min": 18.25,
+        "max": 118.75,
+        "mean": 64.852,
+        "std": 30.069
+      },
+      {
+        "column": "MonthlyCharges",
+        "method": "min-max",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.464,
+        "std": 0.299
+      },
+      {
+        "column": "MonthlyCharges",
+        "method": "z-score",
+        "min": -1.55,
+        "max": 1.793,
+        "mean": -0.0,
+        "std": 1.0
+      },
+      {
+        "column": "TotalCharges",
+        "method": "original",
+        "min": 18.8,
+        "max": 8684.8,
+        "mean": 2288.965,
+        "std": 2265.316
+      },
+      {
+        "column": "TotalCharges",
+        "method": "min-max",
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.262,
+        "std": 0.261
+      },
+      {
+        "column": "TotalCharges",
+        "method": "z-score",
+        "min": -1.002,
+        "max": 2.824,
+        "mean": 0.0,
+        "std": 1.0
+      }
+    ]
+  },
+  "encoding": {
+    "label_encoded": {
+      "gender": {
+        "Female": 0,
+        "Male": 1
+      },
+      "Partner": {
+        "No": 0,
+        "Yes": 1
+      },
+      "Dependents": {
+        "No": 0,
+        "Yes": 1
+      },
+      "PhoneService": {
+        "No": 0,
+        "Yes": 1
+      },
+      "PaperlessBilling": {
+        "No": 0,
+        "Yes": 1
+      },
+      "Churn": {
+        "No": 0,
+        "Yes": 1
+      }
+    },
+    "one_hot_columns": [
+      "MultipleLines",
+      "InternetService",
+      "OnlineSecurity",
+      "OnlineBackup",
+      "DeviceProtection",
+      "TechSupport",
+      "StreamingTV",
+      "StreamingMovies",
+      "Contract",
+      "PaymentMethod",
+      "tenure_group",
+      "charge_band"
+    ],
+    "total_features": 48
+  },
+  "binning": {
+    "tenure_group": [
+      {
+        "bin": "0-12 m",
+        "customers": 2164,
+        "churn_rate_%": 47.37
+      },
+      {
+        "bin": "13-24 m",
+        "customers": 1024,
+        "churn_rate_%": 28.71
+      },
+      {
+        "bin": "25-48 m",
+        "customers": 1594,
+        "churn_rate_%": 20.39
+      },
+      {
+        "bin": "49-72 m",
+        "customers": 2239,
+        "churn_rate_%": 9.51
+      }
+    ],
+    "charge_band": [
+      {
+        "bin": "Low",
+        "customers": 1761,
+        "churn_rate_%": 11.13
+      },
+      {
+        "bin": "Medium",
+        "customers": 1754,
+        "churn_rate_%": 24.46
+      },
+      {
+        "bin": "High",
+        "customers": 1756,
+        "churn_rate_%": 37.36
+      },
+      {
+        "bin": "Very high",
+        "customers": 1750,
+        "churn_rate_%": 32.91
+      }
+    ]
+  },
+  "eda": {
+    "pearson_with_churn": {
+      "SeniorCitizen": 0.1516,
+      "tenure": -0.3515,
+      "MonthlyCharges": 0.1945,
+      "TotalCharges": -0.1979
+    },
+    "spearman_with_churn": {
+      "SeniorCitizen": 0.1516,
+      "tenure": -0.3662,
+      "MonthlyCharges": 0.1859,
+      "TotalCharges": -0.2306
+    },
+    "numeric_vs_churn": [
+      {
+        "feature": "tenure",
+        "point_biserial_r": -0.3515,
+        "p_value": 0.0
+      },
+      {
+        "feature": "MonthlyCharges",
+        "point_biserial_r": 0.1945,
+        "p_value": 0.0
+      },
+      {
+        "feature": "TotalCharges",
+        "point_biserial_r": -0.1979,
+        "p_value": 0.0
+      },
+      {
+        "feature": "SeniorCitizen",
+        "point_biserial_r": 0.1516,
+        "p_value": 0.0
+      }
+    ],
+    "categorical_vs_churn": [
+      {
+        "feature": "Contract",
+        "cramers_v": 0.4096
+      },
+      {
+        "feature": "tenure_group",
+        "cramers_v": 0.3473
+      },
+      {
+        "feature": "OnlineSecurity",
+        "cramers_v": 0.3469
+      },
+      {
+        "feature": "TechSupport",
+        "cramers_v": 0.3424
+      },
+      {
+        "feature": "InternetService",
+        "cramers_v": 0.3225
+      },
+      {
+        "feature": "PaymentMethod",
+        "cramers_v": 0.3022
+      },
+      {
+        "feature": "OnlineBackup",
+        "cramers_v": 0.2916
+      },
+      {
+        "feature": "DeviceProtection",
+        "cramers_v": 0.2809
+      },
+      {
+        "feature": "StreamingMovies",
+        "cramers_v": 0.2307
+      },
+      {
+        "feature": "StreamingTV",
+        "cramers_v": 0.2303
+      },
+      {
+        "feature": "charge_band",
+        "cramers_v": 0.2258
+      },
+      {
+        "feature": "PaperlessBilling",
+        "cramers_v": 0.1905
+      },
+      {
+        "feature": "Dependents",
+        "cramers_v": 0.163
+      },
+      {
+        "feature": "Partner",
+        "cramers_v": 0.1487
+      },
+      {
+        "feature": "MultipleLines",
+        "cramers_v": 0.0384
+      },
+      {
+        "feature": "gender",
+        "cramers_v": 0.0
+      },
+      {
+        "feature": "PhoneService",
+        "cramers_v": 0.0
+      }
+    ],
+    "strong_numeric_pairs": [
+      {
+        "pair": "tenure ~ TotalCharges",
+        "r": 0.825
+      },
+      {
+        "pair": "MonthlyCharges ~ TotalCharges",
+        "r": 0.65
+      }
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "tenure_zscore",
+      "rf_importance": 0.1197,
+      "mutual_info": 0.0737
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "rf_importance": 0.1113,
+      "mutual_info": 0.0877
+    },
+    {
+      "feature": "TotalCharges_zscore",
+      "rf_importance": 0.0818,
+      "mutual_info": 0.0417
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "rf_importance": 0.0642,
+      "mutual_info": 0.0561
+    },
+    {
+      "feature": "MonthlyCharges_zscore",
+      "rf_importance": 0.0625,
+      "mutual_info": 0.0462
+    },
+    {
+      "feature": "Contract_Two year",
+      "rf_importance": 0.0601,
+      "mutual_info": 0.0529
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "rf_importance": 0.0559,
+      "mutual_info": 0.0493
+    },
+    {
+      "feature": "TechSupport_No",
+      "rf_importance": 0.0478,
+      "mutual_info": 0.0662
+    },
+    {
+      "feature": "tenure_group_0-12 m",
+      "rf_importance": 0.0363,
+      "mutual_info": 0.0545
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "rf_importance": 0.0312,
+      "mutual_info": 0.0478
+    },
+    {
+      "feature": "tenure_group_49-72 m",
+      "rf_importance": 0.0262,
+      "mutual_info": 0.0386
+    },
+    {
+      "feature": "Contract_One year",
+      "rf_importance": 0.0195,
+      "mutual_info": 0.015
+    },
+    {
+      "feature": "InternetService_DSL",
+      "rf_importance": 0.0188,
+      "mutual_info": 0.0175
+    },
+    {
+      "feature": "OnlineBackup_No",
+      "rf_importance": 0.0165,
+      "mutual_info": 0.0387
+    },
+    {
+      "feature": "TechSupport_No internet service",
+      "rf_importance": 0.0134,
+      "mutual_info": 0.0322
+    },
+    {
+      "feature": "PaperlessBilling",
+      "rf_importance": 0.0128,
+      "mutual_info": 0.0214
+    },
+    {
+      "feature": "StreamingMovies_No internet service",
+      "rf_importance": 0.0124,
+      "mutual_info": 0.0381
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "rf_importance": 0.0122,
+      "mutual_info": 0.0141
+    },
+    {
+      "feature": "DeviceProtection_No",
+      "rf_importance": 0.0108,
+      "mutual_info": 0.0258
+    },
+    {
+      "feature": "StreamingTV_No internet service",
+      "rf_importance": 0.0102,
+      "mutual_info": 0.0273
+    }
+  ],
+  "model": {
+    "name": "RandomForestClassifier (200 trees, max_depth 10, balanced)",
+    "metrics": {
+      "accuracy": 0.753,
+      "precision": 0.5234,
+      "recall": 0.7527,
+      "f1": 0.6174,
+      "roc_auc": 0.841,
+      "train_rows": 5616,
+      "test_rows": 1405,
+      "confusion_matrix": [
+        [
+          778,
+          255
+        ],
+        [
+          92,
+          280
+        ]
+      ]
+    }
+  },
+  "charts": [
+    {
+      "type": "univariate",
+      "title": "Churn distribution",
+      "file": "churn_distribution.png"
+    },
+    {
+      "type": "univariate",
+      "title": "Numeric distributions (histogram + KDE)",
+      "file": "numeric_distributions.png"
+    },
+    {
+      "type": "univariate",
+      "title": "Numeric box plots",
+      "file": "numeric_boxplots.png"
+    },
+    {
+      "type": "univariate",
+      "title": "Categorical counts",
+      "file": "categorical_counts.png"
+    },
+    {
+      "type": "bivariate",
+      "title": "Monthly charges and tenure by churn",
+      "file": "charges_tenure_by_churn.png"
+    },
+    {
+      "type": "bivariate",
+      "title": "Churn rate by contract and bins",
+      "file": "churn_rate_by_category.png"
+    },
+    {
+      "type": "bivariate",
+      "title": "Internet service and payment method vs churn",
+      "file": "service_payment_vs_churn.png"
+    },
+    {
+      "type": "bivariate",
+      "title": "Tenure vs TotalCharges scatter",
+      "file": "tenure_vs_totalcharges.png"
+    },
+    {
+      "type": "bivariate",
+      "title": "Correlation heatmaps",
+      "file": "correlation_heatmap.png"
+    },
+    {
+      "type": "feature importance",
+      "title": "Feature importance",
+      "file": "feature_importance.png"
+    }
+  ],
+  "duration_seconds": 14.83
+}
