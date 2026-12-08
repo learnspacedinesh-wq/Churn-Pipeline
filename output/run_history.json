@@ -1,502 +1,502 @@
 [
   {
-    "generated_at": "2026-12-08T12:25:56.412175+00:00",
-    "flow_run_id": "06b17e17-9ea3-70dc-8000-3431f816f0ef",
-    "flow_run_name": "asparagus-raccoon",
+    "generated_at": "2026-12-08T15:02:35.483153+00:00",
+    "flow_run_id": "06b18167-f99b-7d77-8000-5bc5beee61bd",
+    "flow_run_name": "tested-wildcat",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 18.53
+    "duration_seconds": 25.99
   },
   {
-    "generated_at": "2026-12-08T12:26:05.787080+00:00",
-    "flow_run_id": "06b17e17-9ea3-7551-8000-4446385e5844",
-    "flow_run_name": "satisfied-salmon",
+    "generated_at": "2026-12-08T15:02:41.440557+00:00",
+    "flow_run_id": "06b18167-f99c-73cd-8000-ce380236eb3b",
+    "flow_run_name": "blond-ringtail",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 19.84
+    "duration_seconds": 23.87
   },
   {
-    "generated_at": "2026-12-08T12:26:12.233328+00:00",
-    "flow_run_id": "06b17e17-9ea4-72b1-8000-cd38aaf3b6b4",
-    "flow_run_name": "lush-tamarin",
+    "generated_at": "2026-12-08T15:02:51.013124+00:00",
+    "flow_run_id": "06b18167-f99c-70ba-8000-083a5df0935c",
+    "flow_run_name": "mustard-whale",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 18.2
+    "duration_seconds": 21.91
   },
   {
-    "generated_at": "2026-12-08T12:26:19.127076+00:00",
-    "flow_run_id": "06b17e17-9ea4-7ced-8000-d3548f945809",
-    "flow_run_name": "invisible-rhino",
+    "generated_at": "2026-12-08T15:03:00.439527+00:00",
+    "flow_run_id": "06b18167-f99b-787f-8000-4b9524314dda",
+    "flow_run_name": "muscular-foxhound",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 16.84
+    "duration_seconds": 19.24
   },
   {
-    "generated_at": "2026-12-08T12:26:26.916978+00:00",
-    "flow_run_id": "06b17e17-9ea5-7107-8000-2eeab78aa928",
-    "flow_run_name": "industrious-pigeon",
+    "generated_at": "2026-12-08T15:03:17.455819+00:00",
+    "flow_run_id": "06b18167-f99c-76e7-8000-6bb434fe360c",
+    "flow_run_name": "denim-angelfish",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 15.18
+    "duration_seconds": 14.75
   },
   {
-    "generated_at": "2026-12-08T12:26:32.889660+00:00",
-    "flow_run_id": "06b17e17-9ea3-7dda-8000-cc3c8133f64e",
-    "flow_run_name": "devout-firefly",
+    "generated_at": "2026-12-08T15:05:10.004499+00:00",
+    "flow_run_id": "06b18167-f99c-79d6-8000-ef96c0be21c4",
+    "flow_run_name": "fearless-mastiff",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.22
+    "duration_seconds": 15.95
   },
   {
-    "generated_at": "2026-12-08T12:26:38.958877+00:00",
-    "flow_run_id": "06b17e17-9ea5-7345-8000-de603d248182",
-    "flow_run_name": "mellow-owl",
+    "generated_at": "2026-12-08T15:07:15.219808+00:00",
+    "flow_run_id": "06b18167-f99c-7ca6-8000-9247cf88bb12",
+    "flow_run_name": "organic-rhino",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 12.84
+    "duration_seconds": 16.34
   },
   {
-    "generated_at": "2026-12-08T12:26:52.235284+00:00",
-    "flow_run_id": "06b17e17-9ea5-757a-8000-b4fe42d1788d",
-    "flow_run_name": "lively-galago",
+    "generated_at": "2026-12-08T15:09:11.541447+00:00",
+    "flow_run_id": "06b18167-f99c-7f7b-8000-1d6940338392",
+    "flow_run_name": "statuesque-stork",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 9.09
+    "duration_seconds": 15.35
   },
   {
-    "generated_at": "2026-12-08T12:30:34.500871+00:00",
-    "flow_run_id": "06b17e17-9ea5-778c-8000-7c6052d42b50",
-    "flow_run_name": "remarkable-silkworm",
+    "generated_at": "2026-12-08T15:11:14.044890+00:00",
+    "flow_run_id": "06b18167-f99d-7269-8000-10917a486695",
+    "flow_run_name": "brown-gopher",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 71.07
+    "duration_seconds": 16.81
   },
   {
-    "generated_at": "2026-12-08T12:32:20.348775+00:00",
-    "flow_run_id": "06b17e17-9ea5-79a1-8000-1776b63b6cbf",
-    "flow_run_name": "fast-smilodon",
+    "generated_at": "2026-12-08T15:13:15.907085+00:00",
+    "flow_run_id": "06b18167-f99d-7551-8000-5b25544d51cd",
+    "flow_run_name": "petite-grebe",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 65.78
+    "duration_seconds": 16.16
   },
   {
-    "generated_at": "2026-12-08T12:33:34.269018+00:00",
-    "flow_run_id": "06b17e17-9ea5-7bb7-8000-e8a9f8381e7a",
-    "flow_run_name": "cerise-swift",
+    "generated_at": "2026-12-08T15:15:34.120979+00:00",
+    "flow_run_id": "06b18167-f99d-78c8-8000-7d325f4addd4",
+    "flow_run_name": "gray-warthog",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 21.95
+    "duration_seconds": 31.59
   },
   {
-    "generated_at": "2026-12-08T12:35:06.545794+00:00",
-    "flow_run_id": "06b17e17-9ea5-7ddc-8000-170407880bd3",
-    "flow_run_name": "enlightened-ferret",
+    "generated_at": "2026-12-08T15:17:20.443685+00:00",
+    "flow_run_id": "06b18167-f99d-7bcb-8000-117a53b74190",
+    "flow_run_name": "terrestrial-pudu",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.94
+    "duration_seconds": 17.39
   },
   {
-    "generated_at": "2026-12-08T12:37:00.123453+00:00",
-    "flow_run_id": "06b17e17-9ea6-737f-8000-c0e8a6946a61",
-    "flow_run_name": "prehistoric-manatee",
+    "generated_at": "2026-12-08T15:29:30.940106+00:00",
+    "flow_run_id": "06b18167-f99e-745f-8000-7ce580570f77",
+    "flow_run_name": "smiling-griffin",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.67
+    "duration_seconds": 37.91
   },
   {
-    "generated_at": "2026-12-08T12:39:31.474818+00:00",
-    "flow_run_id": "06b17e17-9ea6-7697-8000-529b6e93d39c",
-    "flow_run_name": "classic-prawn",
+    "generated_at": "2026-12-08T15:29:37.942488+00:00",
+    "flow_run_id": "06b18167-f99e-7731-8000-2d250b0e3719",
+    "flow_run_name": "marigold-galago",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 27.23
+    "duration_seconds": 37.06
   },
   {
-    "generated_at": "2026-12-08T12:39:51.165227+00:00",
-    "flow_run_id": "01a2553f-cc54-7b14-ad6c-7eb82b1c862f",
-    "flow_run_name": "groovy-ermine",
+    "generated_at": "2026-12-08T15:29:46.588057+00:00",
+    "flow_run_id": "06b18167-f99e-7a08-8000-47de2f7ab02b",
+    "flow_run_name": "bipedal-tarantula",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 30.32
+    "duration_seconds": 33.52
   },
   {
-    "generated_at": "2026-12-08T12:40:00.665562+00:00",
-    "flow_run_id": "01a2553f-cc54-79eb-b120-e46a74896db6",
-    "flow_run_name": "antique-eagle",
+    "generated_at": "2026-12-08T15:31:06.113848+00:00",
+    "flow_run_id": "06b18221-e4a9-73d3-8000-861d3ae09efc",
+    "flow_run_name": "savvy-horse",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 31.22
+    "duration_seconds": 22.48
   },
   {
-    "generated_at": "2026-12-08T12:41:00.075226+00:00",
-    "flow_run_id": "06b17e17-9ea6-7a01-8000-62c15fc7a426",
-    "flow_run_name": "mature-ostrich",
+    "generated_at": "2026-12-08T15:33:08.460391+00:00",
+    "flow_run_id": "06b18221-e4aa-7293-8000-222f65b404b3",
+    "flow_run_name": "crafty-manul",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 16.09
+    "duration_seconds": 30.33
   },
   {
-    "generated_at": "2026-12-08T12:43:00.316429+00:00",
-    "flow_run_id": "06b17e17-9ea6-7e44-8000-6f9909af78ce",
-    "flow_run_name": "illustrious-grouse",
+    "generated_at": "2026-12-08T15:35:01.304629+00:00",
+    "flow_run_id": "06b18221-e4aa-7757-8000-e715428a852d",
+    "flow_run_name": "grumpy-cormorant",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.96
+    "duration_seconds": 21.07
   },
   {
-    "generated_at": "2026-12-08T12:45:03.419496+00:00",
-    "flow_run_id": "06b17e17-9ea7-70bd-8000-39ff4e61699b",
-    "flow_run_name": "valiant-partridge",
+    "generated_at": "2026-12-08T15:37:00.279771+00:00",
+    "flow_run_id": "06b18221-e4aa-7aba-8000-0d6c5ecdb38b",
+    "flow_run_name": "majestic-orangutan",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 16.5
+    "duration_seconds": 18.63
   },
   {
-    "generated_at": "2026-12-08T12:47:04.792350+00:00",
-    "flow_run_id": "06b17e17-9ea7-730c-8000-83814f071732",
-    "flow_run_name": "wandering-starling",
+    "generated_at": "2026-12-08T15:39:05.186749+00:00",
+    "flow_run_id": "06b18221-e4aa-7de6-8000-b016eb2f7e4a",
+    "flow_run_name": "wisteria-sawfly",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.22
+    "duration_seconds": 23.49
   },
   {
-    "generated_at": "2026-12-08T12:48:13.089675+00:00",
-    "flow_run_id": "06b17fc6-c4ff-7c81-8000-e416e70985a1",
+    "generated_at": "2026-12-08T15:40:55.573174+00:00",
+    "flow_run_id": "06b18221-e4ab-710f-8000-52bf26238fa7",
+    "flow_run_name": "discerning-oyster",
+    "records": 7043,
+    "missing_before": 11,
+    "missing_after": 0,
+    "roc_auc": 0.841,
+    "duration_seconds": 13.83
+  },
+  {
+    "generated_at": "2026-12-08T15:43:01.437831+00:00",
+    "flow_run_id": "06b18221-e4ab-7462-8000-d399fd7b38fd",
+    "flow_run_name": "tidy-waxbill",
+    "records": 7043,
+    "missing_before": 11,
+    "missing_after": 0,
+    "roc_auc": 0.841,
+    "duration_seconds": 15.05
+  },
+  {
+    "generated_at": "2026-12-08T15:44:59.966231+00:00",
+    "flow_run_id": "06b18221-e4ab-7841-8000-a00d6369cf5b",
+    "flow_run_name": "spectacular-guan",
+    "records": 7043,
+    "missing_before": 11,
+    "missing_after": 0,
+    "roc_auc": 0.841,
+    "duration_seconds": 23.37
+  },
+  {
+    "generated_at": "2026-12-08T15:47:22.689924+00:00",
+    "flow_run_id": "06b18221-e4ab-7dc8-8000-204026c776cd",
+    "flow_run_name": "spiffy-zebra",
+    "records": 7043,
+    "missing_before": 11,
+    "missing_after": 0,
+    "roc_auc": 0.841,
+    "duration_seconds": 30.37
+  },
+  {
+    "generated_at": "2026-12-08T15:49:06.257093+00:00",
+    "flow_run_id": "06b18221-e4ac-70ba-8000-55d6a699cf39",
+    "flow_run_name": "zircon-cat",
+    "records": 7043,
+    "missing_before": 11,
+    "missing_after": 0,
+    "roc_auc": 0.841,
+    "duration_seconds": 29.88
+  },
+  {
+    "generated_at": "2026-12-08T15:49:33.098996+00:00",
+    "flow_run_id": "06b1826d-568c-7005-8000-ef6efe65493f",
     "flow_run_name": "manual-api-run",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.31
+    "duration_seconds": 29.45
   },
   {
-    "generated_at": "2026-12-08T12:48:59.596406+00:00",
-    "flow_run_id": "06b17e17-9ea7-7541-8000-06273939bcbd",
-    "flow_run_name": "cooperative-kestrel",
+    "generated_at": "2026-12-08T15:51:22.151215+00:00",
+    "flow_run_id": "06b18221-e4ac-73ab-8000-07193d5cb73a",
+    "flow_run_name": "nimble-caterpillar",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.64
+    "duration_seconds": 41.13
   },
   {
-    "generated_at": "2026-12-08T12:51:03.136262+00:00",
-    "flow_run_id": "06b17e17-9ea7-775f-8000-e15fdf51fb30",
-    "flow_run_name": "keen-antelope",
-    "records": 7043,
-    "missing_before": 11,
-    "missing_after": 0,
-    "roc_auc": 0.841,
-    "duration_seconds": 10.54
-  },
-  {
-    "generated_at": "2026-12-08T12:52:54.173957+00:00",
-    "flow_run_id": "06b17e17-9ea7-7967-8000-8d71aa617842",
-    "flow_run_name": "miniature-koala",
-    "records": 7043,
-    "missing_before": 11,
-    "missing_after": 0,
-    "roc_auc": 0.841,
-    "duration_seconds": 10.54
-  },
-  {
-    "generated_at": "2026-12-08T12:56:03.788196+00:00",
-    "flow_run_id": "06b17fdc-ebcd-795e-8000-29299c7760f9",
-    "flow_run_name": "apricot-kangaroo",
-    "records": 7043,
-    "missing_before": 11,
-    "missing_after": 0,
-    "roc_auc": 0.841,
-    "duration_seconds": 23.27
-  },
-  {
-    "generated_at": "2026-12-08T12:57:18.685138+00:00",
-    "flow_run_id": "06b17fe9-2728-7967-8000-dd3d55214ad6",
+    "generated_at": "2026-12-08T15:52:09.596962+00:00",
+    "flow_run_id": "06b18276-9184-7770-8000-ad54296c8ef4",
     "flow_run_name": "manual-api-run",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.46
+    "duration_seconds": 32.12
   },
   {
-    "generated_at": "2026-12-08T12:57:38.710992+00:00",
-    "flow_run_id": "06b17fea-deac-771d-8000-fe3c35823d10",
-    "flow_run_name": "manual-api-run",
+    "generated_at": "2026-12-08T15:53:21.054937+00:00",
+    "flow_run_id": "06b18221-e4ac-76b6-8000-c8d13aadcb8a",
+    "flow_run_name": "ingenious-muskrat",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.96
+    "duration_seconds": 35.53
   },
   {
-    "generated_at": "2026-12-08T12:57:50.272805+00:00",
-    "flow_run_id": "06b17fdc-ebce-7683-8000-7b69b75095fd",
-    "flow_run_name": "spectacular-inchworm",
+    "generated_at": "2026-12-08T15:55:31.144318+00:00",
+    "flow_run_id": "06b18221-e4ac-7998-8000-f1605027709e",
+    "flow_run_name": "congenial-galago",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 11.19
+    "duration_seconds": 37.79
   },
   {
-    "generated_at": "2026-12-08T12:58:42.793130+00:00",
-    "flow_run_id": "06b17fee-745a-7f19-8000-e0051be28990",
-    "flow_run_name": "manual-api-run",
+    "generated_at": "2026-12-08T15:57:01.587712+00:00",
+    "flow_run_id": "06b18221-e4ac-7c6f-8000-9bf75095b545",
+    "flow_run_name": "fiery-lemur",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.06
+    "duration_seconds": 23.29
   },
   {
-    "generated_at": "2026-12-08T12:59:56.275408+00:00",
-    "flow_run_id": "06b17fdc-ebce-7a5c-8000-adf3fcb98fb2",
-    "flow_run_name": "jasmine-kudu",
+    "generated_at": "2026-12-08T16:08:48.816389+00:00",
+    "flow_run_id": "06b18221-e4ac-7f35-8000-914d73efffb1",
+    "flow_run_name": "ebony-tuna",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 9.55
+    "duration_seconds": 588.81
   },
   {
-    "generated_at": "2026-12-08T13:01:33.121302+00:00",
-    "flow_run_id": "06b17ff9-55f5-7025-8000-e77644882f77",
-    "flow_run_name": "manual-api-run",
+    "generated_at": "2026-12-08T16:11:37.175335+00:00",
+    "flow_run_id": "06b18221-e4ad-7218-8000-6af7dc46593a",
+    "flow_run_name": "amiable-markhor",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 12.67
+    "duration_seconds": 265.97
   },
   {
-    "generated_at": "2026-12-08T13:02:03.334067+00:00",
-    "flow_run_id": "06b17fdc-ebce-7e1d-8000-40bb9624e8cf",
-    "flow_run_name": "eminent-puffin",
+    "generated_at": "2026-12-08T16:12:03.725486+00:00",
+    "flow_run_id": "06b18221-e4ad-752f-8000-ff26f981b08d",
+    "flow_run_name": "steel-mamba",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 18.39
+    "duration_seconds": 148.53
   },
   {
-    "generated_at": "2026-12-08T13:02:45.407444+00:00",
-    "flow_run_id": "06b17ffd-8cc8-7d4d-8000-2b074bae24d6",
-    "flow_run_name": "manual-api-run",
+    "generated_at": "2026-12-08T16:12:23.780241+00:00",
+    "flow_run_id": "06b18221-e4ad-7860-8000-1c1d11761a1b",
+    "flow_run_name": "shiny-hare",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.29
+    "duration_seconds": 102.83
   },
   {
-    "generated_at": "2026-12-08T13:04:02.936589+00:00",
-    "flow_run_id": "06b17fdc-ebcf-7139-8000-193a493d13b4",
-    "flow_run_name": "energetic-elephant",
+    "generated_at": "2026-12-08T16:12:35.259484+00:00",
+    "flow_run_id": "06b18221-e4ad-7b35-8000-533eaa358c31",
+    "flow_run_name": "vigilant-elephant",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 12.31
+    "duration_seconds": 50.74
   },
   {
-    "generated_at": "2026-12-08T13:05:57.557416+00:00",
-    "flow_run_id": "06b17fdc-ebcf-73fa-8000-22407ff02b7a",
-    "flow_run_name": "blue-cobra",
+    "generated_at": "2026-12-08T16:12:48.895256+00:00",
+    "flow_run_id": "06b18221-e4ad-7e07-8000-b2a86447cc87",
+    "flow_run_name": "rigorous-hawk",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.55
+    "duration_seconds": 30.82
   },
   {
-    "generated_at": "2026-12-08T13:07:33.889989+00:00",
-    "flow_run_id": "06b1800f-3f15-7029-8000-6c0e3271baad",
-    "flow_run_name": "manual-api-run",
+    "generated_at": "2026-12-08T16:12:59.916859+00:00",
+    "flow_run_id": "06b18221-e4ae-70c7-8000-288b9f0b3d94",
+    "flow_run_name": "quantum-penguin",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 13.92
+    "duration_seconds": 26.65
   },
   {
-    "generated_at": "2026-12-08T13:07:56.988711+00:00",
-    "flow_run_id": "06b17fdc-ebcf-76a6-8000-6e524d8db336",
-    "flow_run_name": "enchanted-locust",
+    "generated_at": "2026-12-08T16:13:09.478186+00:00",
+    "flow_run_id": "06b18221-e4ae-7398-8000-6cb08711ef6c",
+    "flow_run_name": "able-weasel",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 15.37
+    "duration_seconds": 24.74
   },
   {
-    "generated_at": "2026-12-08T13:09:56.928492+00:00",
-    "flow_run_id": "06b17fdc-ebcf-7938-8000-c33037b43e38",
-    "flow_run_name": "vanilla-ibex",
+    "generated_at": "2026-12-08T16:15:26.641463+00:00",
+    "flow_run_id": "06b18221-e4ae-7682-8000-d9cca9d7a751",
+    "flow_run_name": "tan-fox",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 18.59
+    "duration_seconds": 43.16
   },
   {
-    "generated_at": "2026-12-08T13:11:50.618840+00:00",
-    "flow_run_id": "06b17fdc-ebcf-7bc9-8000-ca896b687193",
-    "flow_run_name": "thankful-cheetah",
+    "generated_at": "2026-12-08T16:18:47.756323+00:00",
+    "flow_run_id": "06b18221-e4ae-7947-8000-6308f06f56bf",
+    "flow_run_name": "spicy-tody",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.26
+    "duration_seconds": 95.55
   },
   {
-    "generated_at": "2026-12-08T13:13:54.427203+00:00",
-    "flow_run_id": "06b17fdc-ebcf-7fba-8000-8894bbe43843",
-    "flow_run_name": "origami-ape",
+    "generated_at": "2026-12-08T16:21:12.764189+00:00",
+    "flow_run_id": "06b18221-e4ae-7c31-8000-cf60be2aa2cd",
+    "flow_run_name": "omniscient-frog",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.15
+    "duration_seconds": 114.3
   },
   {
-    "generated_at": "2026-12-08T13:15:53.930999+00:00",
-    "flow_run_id": "06b17fdc-ebd0-7423-8000-8d282748ae58",
-    "flow_run_name": "just-avocet",
+    "generated_at": "2026-12-08T16:24:19.065444+00:00",
+    "flow_run_id": "06b18221-e4ae-7e93-8000-63994d6d86b1",
+    "flow_run_name": "pastel-centipede",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 14.11
+    "duration_seconds": 152.11
   },
   {
-    "generated_at": "2026-12-08T13:17:58.113750+00:00",
-    "flow_run_id": "06b17fdc-ebd0-76db-8000-7c1d40704fea",
-    "flow_run_name": "illegal-lynx",
+    "generated_at": "2026-12-08T16:25:52.463278+00:00",
+    "flow_run_id": "06b18221-e4af-70c8-8000-8e26fcd26a8d",
+    "flow_run_name": "visionary-peacock",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 13.75
+    "duration_seconds": 104.53
   },
   {
-    "generated_at": "2026-12-08T13:19:54.719559+00:00",
-    "flow_run_id": "06b17fdc-ebd0-798f-8000-97f5625d9939",
-    "flow_run_name": "gainful-uakari",
+    "generated_at": "2026-12-08T16:27:13.266541+00:00",
+    "flow_run_id": "06b18221-e4af-7323-8000-21f361c58c0d",
+    "flow_run_name": "aquatic-termite",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 12.9
+    "duration_seconds": 107.44
   },
   {
-    "generated_at": "2026-12-08T13:21:46.852558+00:00",
-    "flow_run_id": "06b17fdc-ebd0-7c1a-8000-8df4e20680a2",
-    "flow_run_name": "loyal-sheep",
+    "generated_at": "2026-12-08T16:29:02.944926+00:00",
+    "flow_run_id": "06b18221-e4af-7574-8000-0bd0909296ce",
+    "flow_run_name": "poetic-butterfly",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 10.18
+    "duration_seconds": 103.95
   },
   {
-    "generated_at": "2026-12-08T13:24:07.139268+00:00",
-    "flow_run_id": "06b17fdc-ebd1-70f7-8000-f8cdfd3d1acd",
-    "flow_run_name": "encouraging-flounder",
+    "generated_at": "2026-12-08T16:30:30.072332+00:00",
+    "flow_run_id": "06b18221-e4af-793e-8000-37ae41b2d51f",
+    "flow_run_name": "intelligent-giraffe",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 26.29
+    "duration_seconds": 62.48
   },
   {
-    "generated_at": "2026-12-08T13:25:49.519479+00:00",
-    "flow_run_id": "06b17fdc-ebd1-73dc-8000-0ed53b8bb427",
-    "flow_run_name": "liberal-rat",
+    "generated_at": "2026-12-08T16:31:37.936073+00:00",
+    "flow_run_id": "06b18221-e4af-7f73-8000-8e96081a6c9d",
+    "flow_run_name": "azure-alpaca",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 11.41
+    "duration_seconds": 42.04
   },
   {
-    "generated_at": "2026-12-08T13:27:45.428605+00:00",
-    "flow_run_id": "06b17fdc-ebd1-7650-8000-3b1aaa30a136",
-    "flow_run_name": "porcelain-oarfish",
+    "generated_at": "2026-12-08T16:33:07.747066+00:00",
+    "flow_run_id": "06b18221-e4b0-71e9-8000-aef273b5724b",
+    "flow_run_name": "conscious-ostrich",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 9.37
+    "duration_seconds": 29.74
   },
   {
-    "generated_at": "2026-12-08T13:29:47.266806+00:00",
-    "flow_run_id": "06b17fdc-ebd1-78c0-8000-0d97a6eb75b9",
-    "flow_run_name": "great-jerboa",
+    "generated_at": "2026-12-08T16:35:30.460285+00:00",
+    "flow_run_id": "06b18221-e4b0-7486-8000-13f51da71ea3",
+    "flow_run_name": "fanatic-degu",
     "records": 7043,
     "missing_before": 11,
     "missing_after": 0,
     "roc_auc": 0.841,
-    "duration_seconds": 9.94
-  },
-  {
-    "generated_at": "2026-12-08T13:31:53.188006+00:00",
-    "flow_run_id": "06b17fdc-ebd1-7b1d-8000-cc4c8a122090",
-    "flow_run_name": "glaring-jaguar",
-    "records": 7043,
-    "missing_before": 11,
-    "missing_after": 0,
-    "roc_auc": 0.841,
-    "duration_seconds": 16.52
-  },
-  {
-    "generated_at": "2026-12-08T13:33:58.779365+00:00",
-    "flow_run_id": "06b17fdc-ebd1-7d70-8000-348da9309017",
-    "flow_run_name": "energetic-ara",
-    "records": 7043,
-    "missing_before": 11,
-    "missing_after": 0,
-    "roc_auc": 0.841,
-    "duration_seconds": 14.83
+    "duration_seconds": 46.38
   }
 ]

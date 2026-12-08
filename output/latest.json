@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T13:33:58.779365+00:00",
-  "prefect_flow_run_id": "06b17fdc-ebd1-7d70-8000-348da9309017",
-  "prefect_flow_run_name": "energetic-ara",
+  "generated_at": "2026-12-08T16:35:30.460285+00:00",
+  "prefect_flow_run_id": "06b18221-e4b0-7486-8000-13f51da71ea3",
+  "prefect_flow_run_name": "fanatic-degu",
   "dataset": {
     "name": "Telco Customer Churn (IBM sample, also on Kaggle)",
     "source": "https://www.kaggle.com/datasets/blastchar/telco-customer-churn",
@@ -675,5 +675,5 @@
       "file": "feature_importance.png"
     }
   ],
-  "duration_seconds": 14.83
+  "duration_seconds": 46.38
 }
